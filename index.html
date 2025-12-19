@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="Invitación a la boda de **** y Mauricio">
+
+  <!-- Listado de css con version dinamica segun modificacion de archivo -->
+  <link rel='stylesheet' href='assets/css/bootstrap.min.css?v=1702488132' />
+  <link rel='stylesheet' href='assets/css/jquery.classycountdown.css?v=1702488134' />
+  <link rel='stylesheet' href='assets/css/jquery.fancybox.min.css?v=1702488134' />
+  <link rel='stylesheet' href='assets/css/styles.css?v=1722011011' />
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Slabo+27px&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/css/all.min.css" rel="stylesheet">
+
+  <title>✉️ Invitación Boda ***** ❤️ Mauri</title>
+
+</head>
+
+<body>
+  <!-- Audio -->
+  <section class="audio">
+    <div class="container">
+      <div class="row">
+        <div class="botonAudio-container">
+          <audio id="audioPrueba" preload="auto" loop>
+            <source src="assets/musica.mp3" type="audio/mp3">
+            ¡Ups! Tu navegador no soporta este archivo de audio.
+          </audio>
+          <div class='animation'>
+            <img id="btnPlay" src="assets/img/icono-musica_play.svg" alt="boton play" onclick="playAudio()"
+              class="botonAudio vertical_shake">
+
+            <img id="btnPausa" src="assets/img/icono-musica_pausa.svg" class="botonAudio hidden" onclick="pauseAudio()"
+              alt="boton pausa">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="portada parallax-portada d-flex justify-content-center align-items-center">
+
+    <div class="logo-portada fade-in-portada">
+      <img class="" src="assets/img/logo-portada.png" alt="">
+      <div class="scroll-down"></div>
+    </div>
+
+  </section>
+
+  <section class="cuenta-regresiva" id="cuenta-regresiva">
+    <div class="container">
+      <div class="reloj">
+        <div class="countdown"></div>
+      </div>
+      <div class="text-center">
+        <img src="assets/img/icono-corazon.svg" alt="" class="icon corazon">
+        <p class="animated p_CuentaRegre">
+          Con mucha ilusión y la Bendición de Dios queremos vivir este momento rodeados de familiares
+          y amigos.
+          <br>Será un honor contar con tu presencia.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ceremonia-fiesta">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-6 columna ceremonia animated">
+          <div class="columna-inner">
+            <img src="assets/img/ceremonia.jpg" alt="" class="img-fluid">
+            <h4>Ceremonia</h4>
+            <p>
+              xx de xxxx a las 19:30 horas (puntual) en xxxxxxxxxxxxxxxxxxxxxx.<br>
+              Av. xxxxxx - xxxxx. </p>
+            <a target="_blank" href="https://maps.app.goo.gl/mmHgsppjH8g4G6Ga9" class="btn">CÓMO LLEGAR</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 columna fiesta animated">
+          <div class="columna-inner">
+            <img src="assets/img/fiesta.jpg" alt="" class="img-fluid">
+            <h4>Recepción</h4>
+            <p>
+              Después de la ceremonia realizaremos una cena en xxxxxx a las 21:00 horas.
+              <br />
+              ¡Te esperamos!
+            </p>
+            <a target="_blank" href="https://maps.app.goo.gl/mmHgsppjH8g4G6Ga9" class="btn">CÓMO LLEGAR</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="confirmar-asistencia parallax-asistencia d-flex justify-content-center align-items-center">
+
+    <div class="container d-flex justify-content-center align-items-center card_asistencia">
+      <div class="asistencia-inner">
+        <h4>RSVP</h4>
+        <p>Esperamos que seas parte de esta celebración. ¡Confírmanos tu asistencia!</p>
+        <a target="_blank" href="https://wa.me/59800000000?text=Confirmo%20asistencia%20para%20__%20personas"
+          class="btn">Confirmar asistencia</a>
+
+        <div class="dropdown">
+          <a class="btn btn-secondary dropdown-toggle" href="#" role="button" id="dropdownMenuLink"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            AGENDAR EVENTO
+          </a>
+          <div class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+            <a target="_blank" id="LinkCalendarGoogle" class="dropdown-item" href="#"><img
+                src="assets/img/icons8-calendario-de-google.svg" class="iconLink mr-3" alt="icono google">Google</a>
+            <a target="_blank" id="LinkCalendarOutlook" class="dropdown-item" href="#"><img
+                src="assets/img/icons8-ms-outlook.svg" class="iconLink mr-3" alt="icono google">Outlook</a>
+            <a target="_blank" id="LinkCalendarMicrosoft365" class="dropdown-item" href="#"><img
+                src="assets/img/icons8-oficina-365.svg" class="iconLink mr-3" alt="icono google">Microsoft
+              365</a>
+            <a target="_blank" id="LinkCalendarApple" class="dropdown-item" href="#"><img
+                src="assets/img/icons8-mac-os.svg" class="iconLink mr-3" alt="icono google">Apple</a>
+            <a target="_blank" id="LinkCalendarYahoo" class="dropdown-item" href="#"><img
+                src="assets/img/icons8-yahoo.svg" class="iconLink mr-3" alt="icono google">Yahoo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="dresscode">
+
+    <div class="container div_dresscode">
+      <img src="assets/img/icono-dresscode.svg" alt="" class="icon dresscode">
+
+      <h4>VESTIMENTA:</h4>
+      <p>
+        Cóctel
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="instagram">
+    <div class="container">
+
+      <div class="fraseInsta animated">
+        <p>
+          ¡Prepárate para nuestro casamiento!
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="galeria">
+
+    <div class="container div_carouserl">
+
+      <div id="carouselExampleInterval" class="carousel slide carousel-fade" data-ride="carousel">
+        <div class="carousel-inner">
+
+          <div class="carousel-item text active" data-interval="5000">
+            <img src="assets/img/galeria/1.jpg" class="d-block" alt="...">
+          </div>
+
+          <div class="carousel-item text " data-interval="5000">
+            <img src="assets/img/galeria/2.jpg" class="d-block" alt="...">
+          </div>
+          <div class="carousel-item text " data-interval="5000">
+            <img src="assets/img/galeria/3.jpg" class="d-block" alt="...">
+          </div>
+
+          <div class="carousel-item text " data-interval="5000">
+            <img src="assets/img/galeria/4.jpg" class="d-block" alt="...">
+          </div>
+
+          <div class="carousel-item text " data-interval="5000">
+            <img src="assets/img/galeria/5.jpg" class="d-block" alt="...">
+          </div>
+
+          <div class="carousel-item text " data-interval="5000">
+            <img src="assets/img/galeria/6.jpg" class="d-block" alt="...">
+          </div>
+
+          <div class="carousel-item text " data-interval="5000">
+            <img src="assets/img/galeria/7.jpg" class="d-block" alt="...">
+          </div>
+
+          <div class="carousel-item text " data-interval="5000">
+            <img src="assets/img/galeria/8.jpg" class="d-block" alt="...">
+          </div>
+
+          <div class="carousel-item text " data-interval="5000">
+            <img src="assets/img/galeria/9.jpg" class="d-block" alt="...">
+          </div>
+
+          <div class="carousel-item text " data-interval="5000">
+            <img src="assets/img/galeria/10.jpg" class="d-block" alt="...">
+          </div>
+
+        </div>
+
+        <a class="carousel-control-prev" href="#carouselExampleInterval" role="button" data-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="sr-only">Previous</span>
+        </a>
+
+        <a class="carousel-control-next" href="#carouselExampleInterval" role="button" data-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="sr-only">Next</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="alojamientos">
+
+    <div class="container div_alojamientos">
+      <h4>INFO ÚTIL</h4>
+      <p>Te dejamos sugerencias de alojamientos, traslados y actividades para que aproveches ese fin de semana al
+        máximo.</p>
+
+      <a data-fancybox data-src="#hidden-alojamientos" href="javascript:;" data-options='{"touch" : false}'
+        class="btn btn-alt">VER MÁS</a>
+
+      <div style="display: none;" id="hidden-alojamientos">
+
+        <span class="title">El Tiempo</span>
+
+        <ul>
+          <li><span style="font-weight: 600;"><a
+                href="https://www.accuweather.com/es/is/svalbardh/696351/weather-forecast/696351">En ****</a></span>
+          </li>
+        </ul>
+
+        <span class="title">Hoteles</span>
+
+        <ul>
+          <li><span style="font-weight: 600;">Hotel ****</span><br><a
+              href="https://maps.app.goo.gl/mmHgsppjH8g4G6Ga9">Ubicación</a></li>
+          <li><span style="font-weight: 600;">Hotel ****</span><br><a
+              href="https://maps.app.goo.gl/mmHgsppjH8g4G6Ga9">Ubicación</a></li>
+        </ul>
+
+        <span class="title">Traslados</span>
+
+        <ul>
+          <li><span style="font-weight: 600;"><a href="https://example.com/">Taxi ****</a></span></li>
+        </ul>
+
+        <span class="title">Restaurantes</span>
+        <ul>
+          <li><span style="font-weight: 600;"><a href="https://maps.app.goo.gl/mmHgsppjH8g4G6Ga9">Restaurant
+                1</a></span></li>
+          <li><span style="font-weight: 600;"><a href="https://maps.app.goo.gl/mmHgsppjH8g4G6Ga9">Restaurant
+                2</a></span></li>
+          <li><span style="font-weight: 600;"><a href="https://maps.app.goo.gl/mmHgsppjH8g4G6Ga9">Restaurant
+                3</a></span></li>
+          <li><span style="font-weight: 600;"><a href="https://maps.app.goo.gl/mmHgsppjH8g4G6Ga9">Restaurant
+                4</a></span></li>
+          <li><span style="font-weight: 600;"><a href="https://maps.app.goo.gl/mmHgsppjH8g4G6Ga9">Restaurant
+                5</a></span>
+          </li>
+        </ul>
+
+      </div>
+      <br>
+
+      <a data-fancybox data-src="#hidden-actividades" href="javascript:;" data-options='{"touch" : false}'
+        class="btn btn-alt">ACTIVIDADES</a>
+
+      <div style="display: none;" id="hidden-actividades">
+
+        <span class="title">Tours en ****</span>
+
+        <ul>
+          <li><span style="font-weight: 600;"><a href="https://example.com">
+                Centro histórico</a></span>
+          </li>
+          <li><span style="font-weight: 600;"><a href="https://example.com">
+                Circuito *****</a></span>
+          </li>
+          <li><span style="font-weight: 600;"><a href="https://example.com">
+                Bus turístico</a></span>
+          </li>
+          <li><span style="font-weight: 600;"><a href="https://example.com">Paseo por ****</a></span>
+          </li>
+          <li><span style="font-weight: 600;">*****</span><br><a
+              href="https://maps.app.goo.gl/mmHgsppjH8g4G6Ga9">Ubicación</a>
+          </li>
+        </ul>
+
+        <span class="title">Tours en ****</span>
+
+        <ul>
+          <li>
+            <span style="font-weight: 600;"><a href="https://example.com">City tour</a></span>
+          </li>
+          <li>
+            <span style="font-weight: 600;"><a href="https://example.com"></a>Tour 2</span>
+          </li>
+        </ul>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="gracias parallax-gracias d-flex justify-content-center align-items-center">
+
+    <div class="container div_gracias">
+
+      <img src="assets/img/gracias.svg" alt="" class="img-fluid">
+      <p>Gracias por acompañarnos y compartir nuestra felicidad...</p>
+
+    </div>
+
+  </section>
+  <script>
+    // Cuenta regresiva
+    var fechaCuentaRegresiva = "1/1/1970 00:00:00 GMT";
+    var colorCirculosCuentaRegresiva = "#565656";
+    var colorTextoCuentaRegresiva = "#565656";
+
+    // Datos para Agenda
+    var fechaInicioEvento = "1/1/1970 00:00:00 GMT";
+    var fechaFinEvento = "1/1/1970 07:00:00 GMT";
+    var tituloEvento = "Boda de **** y Mauri";
+  </script>
+
+  <!-- Listado de js con version dinamica segun modificacion de archivo -->
+  <script type='text/javascript' src='assets/js/jquery-3.5.1.slim.min.js?v=1702488159'></script>
+  <script type='text/javascript' src='assets/js/jquery.knob.js?v=1702488161'></script>
+  <script type='text/javascript' src='assets/js/jquery.throttle.js?v=1702488162'></script>
+  <script type='text/javascript' src='assets/js/jquery.classycountdown.js?v=1702488160'></script>
+  <script type='text/javascript' src='assets/js/popper.min.js?v=1702488163'></script>
+  <script type='text/javascript' src='assets/js/bootstrap.min.js?v=1702488157'></script>
+  <script type='text/javascript' src='assets/js/parallax.min.js?v=1702488162'></script>
+  <script type='text/javascript' src='assets/js/jquery.fancybox.min.js?v=1702488161'></script>
+  <script type='text/javascript' src='assets/js/scripts.js?v=1702488163'></script>
+
+</body>
+
+<script>'undefined' === typeof _trfq || (window._trfq = []); 'undefined' === typeof _trfd && (window._trfd = []), _trfd.push({ 'tccl.baseHost': 'secureserver.net' }, { 'ap': 'cpbh-mt' }, { 'server': 'p3plmcpnl495804' }, { 'dcenter': 'p3' }, { 'cp_id': '3446280' }, { 'cp_cl': '8' }) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script>
+<script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script>
+
+</html>
